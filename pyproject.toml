@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sgpu-vfio"
+version = "0.1.0"
+description = "Automated single-GPU PCI passthrough (QEMU/KVM + OVMF + libvirt) console tool for Arch/CachyOS Linux"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+rich = ["rich>=13.0"]
+
+[project.scripts]
+sgpu-vfio = "sgpu_vfio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sgpu_vfio*"]
